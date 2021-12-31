@@ -19,10 +19,11 @@ Plots:
 Metrics:
 
 - CRPS score [V0.1.0]
-- Negative log likelihood [V0.1.0]
+- Negative log-likelihood [V0.1.0]
 - Mean and standard deviation [V0.1.0]
 - Expected calibration error (ECE) [V0.1.0] 
 - Debiased ECE [V0.1.0] 
+- [Threshold calibration error](https://openreview.net/forum?id=Mx-iNoxLU4t) [future]
 
 Plots:
 
@@ -65,9 +66,11 @@ Plots:
 - Plot the trend of the prediction (assuming it's a time series) [V0.1.0] 
 
 
-## torchuq.evaluate.decision [future V0.2.0] 
+## torchuq.evaluate.decision 
 
-> Evaluate simulated decision making loss for the predictions
+[future V0.2.0] 
+
+> Evaluate simulated decision-making loss for the predictions
 
 ## torchuq.evaluate.categorical 
 
@@ -78,6 +81,8 @@ Metrics:
 - Expected calibration error (ECE) computed by binning [V0.1.0]
 - Expected calibration error (ECE) computed by kernel smoothing [V0.1.0]
 - Classwise ECE [future V0.2.0] 
+- Multi-accuracy [future] 
+- Multi-calibration [future]
 
 Plots:
 
