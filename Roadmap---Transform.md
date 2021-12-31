@@ -42,3 +42,8 @@
 
 - DecisionCalibrator [beta v0.1.0]
 > Class that applies [decision calibration](https://arxiv.org/abs/2107.05719) to a categorical prediction 
+
+## torchuq.transform.multi [future]
+
+> Functions to support multicalibration 
+
